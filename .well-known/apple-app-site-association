@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Y8MPK4VHPK.SRKNKZLR.Sahne"],
+        "components": [
+          { "/": "/oda/*", "comment": "Kumsal canlı oda daveti" }
+        ]
+      }
+    ]
+  }
+}
